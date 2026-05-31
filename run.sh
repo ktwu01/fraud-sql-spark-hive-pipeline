@@ -14,9 +14,60 @@ fi
 
 echo "Using Python interpreter: $PY"
 
-if [[ -x /usr/libexec/java_home ]]; then
-    export JAVA_HOME=$(/usr/libexec/java_home)
-    echo "Using JAVA_HOME: $JAVA_HOME"
+# pyspark 4.1.2 requires Java 17 or newer. Resolve a JDK whose major version is
+# 17 or above. The macOS java_home -v filter is not strict on some systems, so
+# verify the resolved major version and fall back to common Homebrew locations
+# when needed. Only keep a sub-17 JDK as a last resort.
+java_major() {
+    # Prints the major version of the java binary under the given home, or 0.
+    local home="$1"
+    if [[ -x "$home/bin/java" ]]; then
+        "$home/bin/java" -version 2>&1 \
+            | awk -F'"' '/version/ {split($2, a, "."); print (a[1]=="1" ? a[2] : a[1]); exit}'
+    else
+        echo 0
+    fi
+}
+
+pick_java() {
+    local candidates=()
+    if [[ -x /usr/libexec/java_home ]]; then
+        local h
+        for v in 17 21 19 18 20 23; do
+            h="$(/usr/libexec/java_home -v "$v" 2>/dev/null || true)"
+            [[ -n "$h" ]] && candidates+=("$h")
+        done
+    fi
+    candidates+=(
+        /opt/homebrew/opt/openjdk@17
+        /opt/homebrew/opt/openjdk@21
+        /opt/homebrew/opt/openjdk
+        /usr/local/opt/openjdk@17
+        /usr/local/opt/openjdk@21
+    )
+    local c major
+    for c in "${candidates[@]}"; do
+        [[ -d "$c" ]] || continue
+        major="$(java_major "$c")"
+        if [[ "${major:-0}" -ge 17 ]]; then
+            echo "$c"
+            return 0
+        fi
+    done
+    # Last resort: the default JDK even if it is older than 17.
+    if [[ -x /usr/libexec/java_home ]]; then
+        /usr/libexec/java_home 2>/dev/null || true
+    fi
+}
+
+if [[ -z "${JAVA_HOME:-}" ]] || [[ "$(java_major "${JAVA_HOME}")" -lt 17 ]]; then
+    resolved="$(pick_java)"
+    if [[ -n "$resolved" ]]; then
+        export JAVA_HOME="$resolved"
+    fi
+fi
+if [[ -n "${JAVA_HOME:-}" ]]; then
+    echo "Using JAVA_HOME: $JAVA_HOME (Java major $(java_major "$JAVA_HOME"))"
 fi
 
 mkdir -p outputs data
