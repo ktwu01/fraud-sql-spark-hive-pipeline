@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Shared virtual environment
+shared-venv/
+
+# Spark local artifacts
+metastore_db/
+derby.log
+spark-warehouse/
+
+# macOS
+.DS_Store
+
+# Large generated data
+data/parquet/
+data/sqlite/
+
+# data/sample/ is intentionally committed for small sample artifacts.
+!data/sample/
+!data/sample/.gitkeep

@@ -1,0 +1,8 @@
+pyspark==4.1.2
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+
+# sqlite3 ships with the Python standard library.
