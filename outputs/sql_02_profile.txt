@@ -1,0 +1,86 @@
+row_counts|accounts|5075
+row_counts|devices|3000
+row_counts|transactions|50000
+key_nulls|accounts|account_id|0
+key_nulls|devices|device_id|0
+key_nulls|transactions|txn_id|0
+key_nulls|transactions|account_id|0
+key_nulls|transactions|device_id|0
+duplicate_accounts|acc_00177|2
+duplicate_accounts|acc_00247|2
+duplicate_accounts|acc_00324|2
+duplicate_accounts|acc_00357|2
+duplicate_accounts|acc_00388|2
+duplicate_accounts|acc_00508|2
+duplicate_accounts|acc_00638|2
+duplicate_accounts|acc_00672|2
+duplicate_accounts|acc_00699|2
+duplicate_accounts|acc_00724|2
+duplicate_accounts|acc_00783|2
+duplicate_accounts|acc_00798|2
+duplicate_accounts|acc_00875|2
+duplicate_accounts|acc_00955|2
+duplicate_accounts|acc_01025|2
+duplicate_accounts|acc_01065|2
+duplicate_accounts|acc_01093|2
+duplicate_accounts|acc_01316|2
+duplicate_accounts|acc_01354|2
+duplicate_accounts|acc_01379|2
+duplicate_accounts|acc_01434|2
+duplicate_accounts|acc_01442|2
+duplicate_accounts|acc_01449|2
+duplicate_accounts|acc_01456|2
+duplicate_accounts|acc_01460|2
+duplicate_accounts|acc_01706|2
+duplicate_accounts|acc_01788|2
+duplicate_accounts|acc_01838|2
+duplicate_accounts|acc_01864|2
+duplicate_accounts|acc_02188|2
+duplicate_accounts|acc_02208|2
+duplicate_accounts|acc_02275|2
+duplicate_accounts|acc_02356|2
+duplicate_accounts|acc_02567|2
+duplicate_accounts|acc_02572|2
+duplicate_accounts|acc_02610|2
+duplicate_accounts|acc_02614|2
+duplicate_accounts|acc_02632|2
+duplicate_accounts|acc_02639|2
+duplicate_accounts|acc_02662|2
+duplicate_accounts|acc_02684|2
+duplicate_accounts|acc_02769|2
+duplicate_accounts|acc_02983|2
+duplicate_accounts|acc_03137|2
+duplicate_accounts|acc_03156|2
+duplicate_accounts|acc_03170|2
+duplicate_accounts|acc_03196|2
+duplicate_accounts|acc_03217|2
+duplicate_accounts|acc_03229|2
+duplicate_accounts|acc_03244|2
+amount_profile|50000|140|85|17|-114.79|144531.36|109.742685519454
+raw_account_country_values|US|2784
+raw_account_country_values|CA|440
+raw_account_country_values|GB|399
+raw_account_country_values|BR|286
+raw_account_country_values|IN|268
+raw_account_country_values|DE|267
+raw_account_country_values|FR|247
+raw_account_country_values|AU|174
+raw_account_country_values|<NULL>|90
+raw_account_country_values|Gb |23
+raw_account_country_values|BR |21
+raw_account_country_values| de|20
+raw_account_country_values| ca |19
+raw_account_country_values| us |19
+raw_account_country_values|Us|18
+raw_transaction_currency_values|USD|44077
+raw_transaction_currency_values|usd|2480
+raw_transaction_currency_values|CAD|1389
+raw_transaction_currency_values|Usd|1022
+raw_transaction_currency_values|EUR|915
+raw_transaction_currency_values| usd |62
+raw_transaction_currency_values|USD |55
+fraud_prevalence|50000|2955|0.0591
+fraud_type_counts|none|47045
+fraud_type_counts|payment_fraud|1195
+fraud_type_counts|account_takeover|960
+fraud_type_counts|collusion_ring|800

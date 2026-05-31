@@ -1,0 +1,350 @@
+account_features_preview|acc_04346|2025-06-25 09:46:59|US|309|0|19|15918.63|0.631578947368421|12|3|8|8
+account_features_preview|acc_03259|2025-10-06 21:07:27|US|206|0|20|15814.85|0.6|13|1|8|8
+account_features_preview|acc_03398|2026-01-19 11:17:10|US|101|0|17|15748.17|0.470588235294118|10|1|8|8
+account_features_preview|acc_02422|2025-06-07 21:25:23|BR|327|1|21|15558.62|0.666666666666667|14|2|8|8
+account_features_preview|acc_04119|2026-01-20 23:42:17|FR|100|0|18|15478.74|0.611111111111111|11|1|8|8
+account_features_preview|acc_02297|2025-10-27 07:24:54|BR|185|0|20|15349.43|0.45|13|1|8|8
+account_features_preview|acc_00094|2025-09-19 10:18:38|IN|223|0|15|15300.02|0.533333333333333|8|2|8|8
+account_features_preview|acc_04932|2025-09-16 16:46:27|US|226|0|17|15156.59|0.529411764705882|10|2|8|8
+account_features_preview|acc_04386|2025-05-22 11:30:47|US|343|0|13|15024.68|0.461538461538462|6|2|8|8
+account_features_preview|acc_04194|2025-10-28 12:41:52|US|184|0|20|13156.17|0.65|12|2|8|8
+account_features_preview|acc_00925|2025-07-30 15:00:58|US|274|0|22|10892.53|0.636363636363636|15|2|8|8
+account_features_preview|acc_02200|2025-09-11 14:09:06|US|231|0|25|10606.22|0.68|18|2|8|8
+account_features_preview|acc_01306|2025-08-01 22:44:08|CA|272|0|18|10547.61|0.611111111111111|11|1|8|8
+account_features_preview|acc_01280|2026-01-26 01:12:59|FR|94|0|22|10488.75|0.681818181818182|15|2|8|8
+account_features_preview|acc_03014|2025-10-26 19:06:40|AU|186|0|18|10317.82|0.611111111111111|11|1|8|8
+account_features_preview|acc_02699|2025-06-13 05:10:33|US|321|0|15|10140.43|0.533333333333333|8|2|8|8
+account_features_preview|acc_04706|2026-02-05 07:00:16|US|84|0|18|9261.68|0.5|11|2|8|8
+account_features_preview|acc_04338|2025-10-31 10:00:19|BR|181|1|21|5868.15|0.666666666666667|14|2|8|8
+account_features_preview|acc_01584|2025-12-19 00:49:52|IN|132|0|19|5827.33|0.578947368421053|12|2|8|8
+account_features_preview|acc_01885|2025-07-05 12:21:01|US|299|0|19|5676.97|0.578947368421053|12|1|8|8
+account_features_preview|acc_02331|2026-03-11 04:36:59|GB|50|0|22|5595.61|0.545454545454545|15|1|8|8
+account_features_preview|acc_02298|2025-07-21 00:21:38|DE|283|0|15|5440.44|0.466666666666667|8|1|8|8
+account_features_preview|acc_01172|2025-09-20 21:34:19|US|222|0|15|5417.68|0.533333333333333|8|1|8|8
+account_features_preview|acc_04381|2025-09-06 22:28:31|US|236|0|17|5417.1|0.588235294117647|10|1|8|8
+account_features_preview|acc_04751|2026-03-15 07:38:01|BR|46|0|17|5415.13|0.588235294117647|10|1|8|8
+account_features_preview|acc_04170|2025-08-05 04:02:41|US|268|0|16|5389.28|0.5625|9|3|8|8
+account_features_preview|acc_04882|2025-05-03 08:03:08|US|362|0|17|5383.66|0.588235294117647|10|1|8|8
+account_features_preview|acc_00921|2026-03-15 12:46:39|GB|46|0|14|5286.26|0.357142857142857|7|1|8|8
+account_features_preview|acc_02846|2026-03-11 19:55:54|DE|50|0|13|5263.98|0.461538461538462|6|1|8|8
+account_features_preview|acc_03074|2025-11-29 06:39:45|US|152|0|15|5251.8|0.4|8|2|8|8
+account_features_preview|acc_02713|2025-11-06 23:12:25|US|175|0|13|5247.87|0.384615384615385|6|1|8|8
+account_features_preview|acc_01772|2025-09-10 09:07:40|BR|232|0|20|4257.8|0.85|13|2|8|8
+account_features_preview|acc_03808|2025-12-08 09:31:15|GB|143|0|14|3757.58|0.642857142857143|7|2|8|8
+account_features_preview|acc_00698|2025-12-02 09:03:53|CA|149|0|19|3456.98|0.578947368421053|12|3|8|8
+account_features_preview|acc_01271|2025-06-09 21:18:46|GB|325|0|21|3388.31|0.904761904761905|13|4|8|8
+account_features_preview|acc_02304|2026-03-31 05:48:15|GB|30|0|19|3371.08|0.894736842105263|12|2|8|8
+account_features_preview|acc_04209|2025-06-25 03:04:26|UNKNOWN|309|0|17|3365.23|0.588235294117647|10|1|8|8
+account_features_preview|acc_02102|2025-07-02 20:09:38|GB|302|0|16|3365.13|0.5625|9|2|8|8
+account_features_preview|acc_01197|2026-04-24 08:37:12|US|6|0|24|3323.01|0.791666666666667|17|4|8|8
+account_features_preview|acc_01259|2026-02-17 18:02:37|AU|72|0|15|3317.64|0.866666666666667|8|3|8|8
+account_features_preview|acc_00752|2025-06-23 22:34:56|US|311|0|15|3267.82|0.533333333333333|8|2|8|8
+account_features_preview|acc_00627|2025-09-01 10:57:18|GB|241|0|18|3231.21|0.611111111111111|11|3|8|8
+account_features_preview|acc_02283|2026-02-12 10:11:00|AU|77|0|15|3228.14|0.933333333333333|8|3|8|8
+account_features_preview|acc_04091|2025-09-11 18:08:49|US|231|0|22|3130.99|0.863636363636364|15|3|8|8
+account_features_preview|acc_02561|2025-09-08 21:58:25|US|234|0|14|3090.15|0.857142857142857|7|2|8|8
+account_features_preview|acc_00762|2025-11-18 20:13:09|US|163|0|15|3070.89|0.866666666666667|8|2|8|8
+account_features_preview|acc_00670|2025-06-18 05:13:15|GB|316|0|15|3069.9|0.8|8|3|8|8
+account_features_preview|acc_02606|2025-11-11 08:06:25|US|170|0|14|2982.68|0.857142857142857|7|3|8|8
+account_features_preview|acc_02053|2026-04-11 20:24:42|US|19|0|21|2965.18|0.857142857142857|14|3|8|8
+account_features_preview|acc_01470|2026-03-24 16:39:34|US|37|0|23|2959.26|0.91304347826087|16|3|8|8
+device_sharing_preview|dev_00717|217|165|1
+device_sharing_preview|dev_02136|214|161|1
+device_sharing_preview|dev_02546|211|161|1
+device_sharing_preview|dev_02916|182|149|1
+device_sharing_preview|dev_02391|165|139|1
+device_sharing_preview|dev_01912|166|138|1
+device_sharing_preview|dev_00967|164|138|1
+device_sharing_preview|dev_02083|162|137|1
+device_sharing_preview|dev_02418|160|134|1
+device_sharing_preview|dev_02104|155|127|1
+device_sharing_preview|dev_00212|163|126|1
+device_sharing_preview|dev_00503|149|124|1
+device_sharing_preview|dev_00470|124|124|1
+device_sharing_preview|dev_02019|123|123|1
+device_sharing_preview|dev_00045|202|122|1
+device_sharing_preview|dev_00485|173|122|1
+device_sharing_preview|dev_02398|158|119|1
+device_sharing_preview|dev_00179|146|119|1
+device_sharing_preview|dev_00604|183|118|1
+device_sharing_preview|dev_02379|145|118|1
+device_sharing_preview|dev_02210|126|118|1
+device_sharing_preview|dev_02567|119|118|1
+device_sharing_preview|dev_02107|151|116|1
+device_sharing_preview|dev_00049|117|116|1
+device_sharing_preview|dev_02375|115|115|1
+device_sharing_preview|dev_02154|181|114|1
+device_sharing_preview|dev_02737|143|113|1
+device_sharing_preview|dev_00907|114|113|1
+device_sharing_preview|dev_02380|138|112|1
+device_sharing_preview|dev_01517|145|109|1
+device_sharing_preview|dev_00972|139|109|1
+device_sharing_preview|dev_01975|145|108|1
+device_sharing_preview|dev_01006|171|107|1
+device_sharing_preview|dev_00374|157|106|1
+device_sharing_preview|dev_02439|134|106|1
+device_sharing_preview|dev_02972|107|106|1
+device_sharing_preview|dev_02228|164|105|1
+device_sharing_preview|dev_00709|107|105|1
+device_sharing_preview|dev_02515|104|104|1
+device_sharing_preview|dev_01952|144|102|1
+device_sharing_preview|dev_00508|142|98|1
+device_sharing_preview|dev_00078|99|98|1
+device_sharing_preview|dev_01609|99|98|1
+device_sharing_preview|dev_02150|145|95|1
+device_sharing_preview|dev_00200|95|92|1
+device_sharing_preview|dev_01138|28|28|1
+device_sharing_preview|dev_01215|28|28|1
+device_sharing_preview|dev_02023|28|28|1
+device_sharing_preview|dev_00486|26|26|1
+device_sharing_preview|dev_00794|26|26|1
+daily_txn_summary_preview|2025-05-01|122|114|8|0|0.0|6879.11|56.8521487603306|122|0.0
+daily_txn_summary_preview|2025-05-02|117|99|18|0|0.0|6836.56|58.9358620689655|239|0.0
+daily_txn_summary_preview|2025-05-03|108|94|14|0|0.0|5533.37|51.2349074074074|347|0.0
+daily_txn_summary_preview|2025-05-04|118|107|11|0|0.0|5646.02|47.8476271186441|465|0.0
+daily_txn_summary_preview|2025-05-05|138|125|13|0|0.0|7227.63|52.7564233576642|603|0.0
+daily_txn_summary_preview|2025-05-06|112|105|7|0|0.0|5748.71|51.7901801801802|715|0.0
+daily_txn_summary_preview|2025-05-07|119|110|9|0|0.0|54329.48|456.55025210084|834|0.0
+daily_txn_summary_preview|2025-05-08|125|113|12|0|0.0|6271.55|50.1724|837|0.0
+daily_txn_summary_preview|2025-05-09|136|128|8|0|0.0|7174.15|53.940977443609|856|0.0
+daily_txn_summary_preview|2025-05-10|112|105|7|0|0.0|5190.78|46.34625|860|0.0
+daily_txn_summary_preview|2025-05-11|132|119|13|0|0.0|6822.22|52.4786153846154|874|0.0
+daily_txn_summary_preview|2025-05-12|118|101|17|0|0.0|7335.68|62.166779661017|854|0.0
+daily_txn_summary_preview|2025-05-13|115|102|13|0|0.0|6728.39|58.5077391304348|857|0.0
+daily_txn_summary_preview|2025-05-14|135|123|12|0|0.0|6898.5|51.1|873|0.0
+daily_txn_summary_preview|2025-05-15|120|107|13|0|0.0|5981.2|50.6881355932203|868|0.0
+daily_txn_summary_preview|2025-05-16|144|130|14|0|0.0|8359.53|58.4582517482518|876|0.0
+daily_txn_summary_preview|2025-05-17|147|134|13|0|0.0|7503.74|51.3954794520548|911|0.0
+daily_txn_summary_preview|2025-05-18|105|93|12|0|0.0|5274.83|50.2364761904762|884|0.0
+daily_txn_summary_preview|2025-05-19|127|118|9|0|0.0|6640.17|52.2848031496063|893|0.0
+daily_txn_summary_preview|2025-05-20|138|121|17|0|0.0|46043.18|336.081605839416|916|0.0
+daily_txn_summary_preview|2025-05-21|123|108|15|0|0.0|6844.45|56.5657024793388|904|0.0
+daily_txn_summary_preview|2025-05-22|128|116|12|0|0.0|7402.14|58.2845669291339|912|0.0
+daily_txn_summary_preview|2025-05-23|136|121|15|0|0.0|6994.57|51.8116296296296|904|0.0
+daily_txn_summary_preview|2025-05-24|133|118|15|0|0.0|46018.51|346.003834586466|890|0.0
+daily_txn_summary_preview|2025-05-25|126|114|12|0|0.0|6329.84|51.4621138211382|911|0.0
+daily_txn_summary_preview|2025-05-26|117|100|17|0|0.0|5971.84|51.0413675213675|901|0.0
+daily_txn_summary_preview|2025-05-27|132|125|7|0|0.0|5820.45|44.0943181818182|895|0.0
+daily_txn_summary_preview|2025-05-28|130|115|15|0|0.0|5898.46|45.724496124031|902|0.0
+daily_txn_summary_preview|2025-05-29|142|137|5|0|0.0|7828.93|55.1333098591549|916|0.0
+daily_txn_summary_preview|2025-05-30|152|142|10|0|0.0|8996.6|59.5801324503311|932|0.0
+daily_txn_summary_preview|2025-05-31|131|114|17|0|0.0|6914.55|52.7828244274809|930|0.0
+daily_txn_summary_preview|2025-06-01|124|116|8|0|0.0|49146.38|396.341774193548|928|0.0
+daily_txn_summary_preview|2025-06-02|139|124|15|0|0.0|7854.41|56.9160144927536|950|0.0
+daily_txn_summary_preview|2025-06-03|143|133|10|0|0.0|6786.43|47.4575524475525|961|0.0
+daily_txn_summary_preview|2025-06-04|131|121|10|0|0.0|6583.28|50.2540458015267|962|0.0
+daily_txn_summary_preview|2025-06-05|131|116|15|0|0.0|6304.92|48.1291603053435|951|0.0
+daily_txn_summary_preview|2025-06-06|117|104|13|0|0.0|5996.17|51.6911206896552|916|0.0
+daily_txn_summary_preview|2025-06-07|146|131|15|0|0.0|7145.81|48.943904109589|931|0.0
+daily_txn_summary_preview|2025-06-08|145|126|19|0|0.0|7141.01|49.2483448275862|952|0.0
+daily_txn_summary_preview|2025-06-09|125|116|9|0|0.0|5476.16|43.80928|938|0.0
+daily_txn_summary_preview|2025-06-10|137|124|13|0|0.0|7888.74|58.0054411764706|932|0.0
+daily_txn_summary_preview|2025-06-11|137|124|13|0|0.0|7537.04|55.0148905109489|938|0.0
+daily_txn_summary_preview|2025-06-12|167|152|15|0|0.0|7990.96|48.4300606060606|974|0.0
+daily_txn_summary_preview|2025-06-13|112|106|6|0|0.0|5354.86|48.241981981982|969|0.0
+daily_txn_summary_preview|2025-06-14|121|107|14|0|0.0|6813.74|56.3119008264463|944|0.0
+daily_txn_summary_preview|2025-06-15|127|116|11|0|0.0|6546.33|51.545905511811|926|0.0
+daily_txn_summary_preview|2025-06-16|132|120|12|0|0.0|6295.22|48.0551145038168|933|0.0
+daily_txn_summary_preview|2025-06-17|113|101|12|0|0.0|5367.72|47.5019469026549|909|0.0
+daily_txn_summary_preview|2025-06-18|118|104|14|0|0.0|5501.09|46.619406779661|890|0.0
+daily_txn_summary_preview|2025-06-19|117|108|9|0|0.0|5286.94|45.1875213675214|840|0.0
+account_takeover_candidates|acc_02082|UNKNOWN|18|7|12|3|13336.42|7|18|2125.58
+account_takeover_candidates|acc_02389|UNKNOWN|18|7|12|3|9055.49|7|18|1420.51
+account_takeover_candidates|acc_03048|UNKNOWN|17|8|10|3|2703.07|8|17|601.25
+account_takeover_candidates|acc_04209|UNKNOWN|17|8|10|1|3365.23|8|17|448.44
+account_takeover_candidates|acc_01352|US|18|8|11|5|2594.71|8|11|558.97
+account_takeover_candidates|acc_01331|US|18|8|11|5|2339.47|8|11|435.26
+account_takeover_candidates|acc_03266|CA|19|8|12|2|2417.56|8|11|472.38
+account_takeover_candidates|acc_00778|US|25|6|18|5|3936.88|8|11|690.22
+account_takeover_candidates|acc_03283|US|22|6|15|5|3351.16|8|11|490.63
+account_takeover_candidates|acc_01027|FR|22|5|15|4|3393.2|8|11|593.58
+account_takeover_candidates|acc_03232|BR|20|5|13|3|3014.22|8|11|469.7
+account_takeover_candidates|acc_01271|GB|21|8|13|4|3388.31|8|10|457.98
+account_takeover_candidates|acc_01197|US|24|8|17|4|3323.01|8|10|697.95
+account_takeover_candidates|acc_03976|US|19|8|12|4|2863.14|8|10|520.69
+account_takeover_candidates|acc_00896|US|15|8|8|4|2787.03|8|10|504.63
+account_takeover_candidates|acc_04108|US|15|8|8|4|2746.57|8|10|683.75
+account_takeover_candidates|acc_02179|IN|15|8|8|4|2737.33|8|10|476.17
+account_takeover_candidates|acc_00077|DE|24|8|17|4|2670.17|8|10|571.87
+account_takeover_candidates|acc_03022|GB|16|8|9|4|2645.19|8|10|524.73
+account_takeover_candidates|acc_01346|GB|17|8|10|4|2636.48|8|10|642.65
+account_takeover_candidates|acc_01041|BR|17|8|10|4|2605.89|8|10|393.88
+account_takeover_candidates|acc_02997|GB|19|8|12|4|2464.19|8|10|462.96
+account_takeover_candidates|acc_04978|IN|19|8|11|4|2431.4|8|10|387.35
+account_takeover_candidates|acc_00816|US|17|8|10|4|2391.09|8|10|374.47
+account_takeover_candidates|acc_03420|US|14|8|7|4|2261.13|8|10|394.02
+account_takeover_candidates|acc_00593|US|21|8|14|4|2254.61|8|10|338.72
+account_takeover_candidates|acc_00645|DE|23|8|16|3|2807.96|8|10|375.24
+account_takeover_candidates|acc_00937|US|20|8|13|3|2735.87|8|10|475.33
+account_takeover_candidates|acc_03693|US|19|8|11|3|2601.51|8|10|703.7
+account_takeover_candidates|acc_01278|AU|17|8|9|3|2517.89|8|10|422.62
+account_takeover_candidates|acc_00652|US|17|8|10|3|2443.7|8|10|434.14
+account_takeover_candidates|acc_01489|AU|14|8|7|3|2372.57|8|10|633.43
+account_takeover_candidates|acc_03625|US|16|8|9|3|2207.83|8|10|381.38
+account_takeover_candidates|acc_00100|GB|14|8|7|3|2199.52|8|10|623.07
+account_takeover_candidates|acc_01655|IN|14|7|7|3|2695.25|8|10|563.09
+account_takeover_candidates|acc_02386|GB|15|6|8|3|3448.79|8|10|738.26
+account_takeover_candidates|acc_01202|GB|21|6|14|3|3301.0|8|10|794.41
+account_takeover_candidates|acc_04093|AU|16|6|9|3|2900.15|8|10|504.04
+account_takeover_candidates|acc_02491|GB|19|5|12|3|2344.44|8|10|442.13
+account_takeover_candidates|acc_01259|AU|15|8|8|3|3317.64|8|9|593.84
+account_takeover_candidates|acc_00627|GB|18|8|11|3|3231.21|8|9|574.71
+account_takeover_candidates|acc_02283|AU|15|8|8|3|3228.14|8|9|675.83
+account_takeover_candidates|acc_04091|US|22|8|15|3|3130.99|8|9|656.45
+account_takeover_candidates|acc_00670|GB|15|8|8|3|3069.9|8|9|690.81
+account_takeover_candidates|acc_02606|US|14|8|7|3|2982.68|8|9|635.42
+account_takeover_candidates|acc_02053|US|21|8|14|3|2965.18|8|9|588.63
+account_takeover_candidates|acc_01470|US|23|8|16|3|2959.26|8|9|502.82
+account_takeover_candidates|acc_03070|US|13|8|6|3|2778.05|8|9|527.46
+account_takeover_candidates|acc_02315|US|19|8|12|3|2773.72|8|9|485.95
+account_takeover_candidates|acc_00131|BR|14|8|7|3|2761.51|8|9|430.35
+payment_fraud_candidates|txn_011251|acc_04346|dev_00053|2026-04-13 13:51:00|gift_cards|2299.35|837.82|7|US
+payment_fraud_candidates|txn_032536|acc_00094|dev_00410|2026-02-13 23:35:00|gift_cards|2295.76|1020.0|7|IN
+payment_fraud_candidates|txn_047300|acc_03259|dev_00927|2026-02-18 08:23:00|electronics|2276.9|790.74|7|US
+payment_fraud_candidates|txn_037060|acc_04788|dev_02963|2026-02-25 14:00:00|travel|2259.75|768.96|7|US
+payment_fraud_candidates|txn_009430|acc_03398|dev_00891|2025-09-12 09:51:00|travel|2231.25|926.36|7|US
+payment_fraud_candidates|txn_034495|acc_04119|dev_00683|2025-10-03 14:52:00|travel|2224.76|859.93|7|FR
+payment_fraud_candidates|txn_000515|acc_02422|dev_01156|2026-03-11 04:51:00|gift_cards|2223.13|740.89|7|BR
+payment_fraud_candidates|txn_034890|acc_04932|dev_02371|2026-01-10 01:53:00|electronics|2202.53|947.29|7|US
+payment_fraud_candidates|txn_027358|acc_04386|dev_01839|2026-01-11 23:38:00|travel|2195.22|1155.74|7|US
+payment_fraud_candidates|txn_038378|acc_02297|dev_02449|2026-03-17 13:46:00|electronics|2166.4|767.47|7|BR
+payment_fraud_candidates|txn_009739|acc_00925|dev_02926|2026-02-01 19:25:00|travel|1505.08|495.12|7|US
+payment_fraud_candidates|txn_035457|acc_01306|dev_01567|2026-01-21 01:39:00|travel|1499.7|585.98|7|CA
+payment_fraud_candidates|txn_049754|acc_03014|dev_00889|2026-02-06 23:31:00|gift_cards|1499.21|573.21|7|AU
+payment_fraud_candidates|txn_005993|acc_01280|dev_00418|2026-03-12 13:36:00|gift_cards|1498.76|476.76|7|FR
+payment_fraud_candidates|txn_019194|acc_04706|dev_00879|2025-09-04 07:32:00|gift_cards|1493.81|544.8|7|US
+payment_fraud_candidates|txn_002372|acc_02200|dev_01253|2025-10-06 20:58:00|gift_cards|1492.2|424.25|7|US
+payment_fraud_candidates|txn_040600|acc_02699|dev_01455|2025-11-11 18:34:00|travel|1479.82|676.03|7|US
+payment_fraud_candidates|txn_029031|acc_03921|dev_02819|2026-01-11 09:00:00|travel|1470.01|503.48|7|GB
+payment_fraud_candidates|txn_033209|acc_03074|dev_01070|2026-04-12 19:51:00|electronics|764.4|350.12|7|US
+payment_fraud_candidates|txn_024366|acc_02713|dev_01446|2026-03-22 12:44:00|gift_cards|763.56|403.68|7|US
+payment_fraud_candidates|txn_009133|acc_04381|dev_00431|2025-12-29 19:47:00|electronics|762.7|318.65|7|US
+payment_fraud_candidates|txn_031342|acc_00921|dev_00460|2026-01-12 02:41:00|gift_cards|759.99|377.59|7|GB
+payment_fraud_candidates|txn_025572|acc_02331|dev_02181|2025-11-25 21:52:00|electronics|753.14|254.35|7|GB
+payment_fraud_candidates|txn_037508|acc_02232|dev_00478|2026-03-05 03:08:00|electronics|751.16|264.43|7|US
+payment_fraud_candidates|txn_006392|acc_02298|dev_02417|2026-03-09 09:20:00|travel|750.29|362.7|7|DE
+payment_fraud_candidates|txn_024996|acc_03874|dev_01824|2026-02-03 03:02:00|gift_cards|750.27|272.64|7|US
+payment_fraud_candidates|txn_049718|acc_01885|dev_01198|2025-11-16 23:52:00|electronics|749.03|298.79|7|US
+payment_fraud_candidates|txn_031795|acc_04170|dev_01895|2026-01-18 12:30:00|electronics|747.39|336.83|7|US
+payment_fraud_candidates|txn_012398|acc_04338|dev_01618|2026-02-06 22:40:00|electronics|745.18|279.44|7|BR
+payment_fraud_candidates|txn_043928|acc_01172|dev_02041|2025-09-19 02:52:00|electronics|744.59|361.18|7|US
+payment_fraud_candidates|txn_005106|acc_01541|dev_00702|2026-02-23 16:13:00|electronics|743.63|257.38|7|US
+payment_fraud_candidates|txn_002477|acc_00982|dev_00322|2026-02-21 16:04:00|electronics|742.3|303.87|7|CA
+payment_fraud_candidates|txn_002097|acc_04751|dev_01848|2026-02-13 07:25:00|electronics|739.66|318.54|7|BR
+payment_fraud_candidates|txn_010809|acc_01584|dev_02122|2025-10-26 06:49:00|travel|735.29|306.7|7|IN
+payment_fraud_candidates|txn_028462|acc_04882|dev_01318|2025-09-20 06:46:00|gift_cards|726.66|316.69|7|US
+payment_fraud_candidates|txn_039500|acc_02846|dev_00847|2026-03-17 20:18:00|travel|720.46|404.92|7|DE
+payment_fraud_candidates|txn_005808|acc_02964|dev_01044|2026-03-06 18:36:00|travel|2167.38|829.18|6|FR
+payment_fraud_candidates|txn_028987|acc_00615|dev_00439|2026-01-10 04:54:00|electronics|2165.74|818.69|6|US
+payment_fraud_candidates|txn_039325|acc_00968|dev_00919|2026-03-17 00:28:00|gift_cards|2159.19|676.31|6|AU
+payment_fraud_candidates|txn_004359|acc_03156|dev_00654|2025-11-24 08:26:00|travel|2141.51|868.96|6|FR
+payment_fraud_candidates|txn_034574|acc_02209|dev_02521|2025-09-25 14:53:00|travel|2130.08|730.65|6|FR
+payment_fraud_candidates|txn_042098|acc_02082|dev_01144|2026-02-06 14:39:00|travel|2125.58|740.91|6|US
+payment_fraud_candidates|txn_048793|acc_04699|dev_02971|2025-12-11 17:31:00|electronics|2124.57|878.16|6|US
+payment_fraud_candidates|txn_032470|acc_04049|dev_00840|2025-11-05 09:11:00|electronics|2115.9|933.61|6|BR
+payment_fraud_candidates|txn_049707|acc_01122|dev_01754|2025-11-18 16:16:00|travel|2100.5|1085.94|6|FR
+payment_fraud_candidates|txn_001604|acc_02641|dev_00186|2026-04-14 08:09:00|gift_cards|2079.26|877.54|6|US
+payment_fraud_candidates|txn_033093|acc_02920|dev_02488|2026-03-01 21:12:00|electronics|2077.33|1086.94|6|US
+payment_fraud_candidates|txn_006623|acc_00309|dev_01744|2026-04-17 09:50:00|travel|2071.33|1053.65|6|US
+payment_fraud_candidates|txn_028102|acc_00047|dev_00156|2026-03-15 16:49:00|gift_cards|1437.11|553.03|6|US
+payment_fraud_candidates|txn_018673|acc_03616|dev_01166|2025-12-22 06:03:00|travel|1434.67|482.87|6|US
+collusion_ring_candidates|dev_00717|165|217|165|43|55|79|100|2025-05-03 13:00:29|2026-04-30 00:51:12
+collusion_ring_candidates|dev_02136|161|214|161|43|58|64|100|2025-05-05 13:53:25|2026-05-07 04:43:57
+collusion_ring_candidates|dev_02546|161|211|161|40|68|58|100|2025-05-01 17:19:42|2026-05-04 20:14:55
+collusion_ring_candidates|dev_00179|119|146|119|24|33|43|50|2025-05-02 16:13:10|2026-05-07 11:14:05
+collusion_ring_candidates|dev_02379|118|145|118|24|30|40|50|2025-05-07 08:19:36|2026-05-07 07:24:50
+collusion_ring_candidates|dev_01912|138|166|138|23|38|42|50|2025-05-01 22:41:26|2026-05-06 17:14:31
+collusion_ring_candidates|dev_02083|137|162|137|23|36|44|50|2025-05-01 15:13:55|2026-04-21 08:01:57
+collusion_ring_candidates|dev_00503|124|149|124|23|31|45|50|2025-05-01 00:16:00|2026-04-26 10:29:40
+collusion_ring_candidates|dev_02391|139|165|139|22|32|40|50|2025-05-01 14:18:34|2026-05-06 18:22:24
+collusion_ring_candidates|dev_02916|149|182|149|21|29|49|57|2025-05-08 11:38:58|2026-04-27 03:52:45
+collusion_ring_candidates|dev_00967|138|164|138|21|32|37|50|2025-05-03 04:54:49|2026-05-05 04:59:01
+collusion_ring_candidates|dev_02418|134|160|134|21|31|42|50|2025-05-02 08:16:46|2026-05-06 20:07:21
+collusion_ring_candidates|dev_02104|127|155|127|21|42|32|50|2025-05-01 09:59:20|2026-05-07 12:28:49
+collusion_ring_candidates|dev_00212|126|163|126|0|5|27|40|2025-05-02 20:10:14|2026-05-05 12:12:18
+collusion_ring_candidates|dev_00470|124|124|124|0|10|20|0|2025-05-01 11:47:12|2026-05-07 09:06:33
+collusion_ring_candidates|dev_02019|123|123|123|0|8|22|0|2025-05-01 04:56:34|2026-05-06 03:35:52
+collusion_ring_candidates|dev_00485|122|173|122|0|5|21|56|2025-05-05 04:46:48|2026-05-04 14:47:59
+collusion_ring_candidates|dev_00045|122|202|122|0|3|18|88|2025-05-04 11:56:56|2026-05-04 22:31:59
+collusion_ring_candidates|dev_02398|119|158|119|0|8|11|40|2025-05-05 11:07:08|2026-05-07 20:10:00
+collusion_ring_candidates|dev_02567|118|119|118|0|7|20|0|2025-05-05 11:05:12|2026-05-03 00:34:27
+collusion_ring_candidates|dev_02210|118|126|118|0|4|16|8|2025-05-05 07:18:01|2026-05-02 15:09:22
+collusion_ring_candidates|dev_00604|118|183|118|0|2|22|72|2025-05-05 12:04:03|2026-05-04 18:10:36
+collusion_ring_candidates|dev_00049|116|117|116|0|4|21|0|2025-05-02 17:42:59|2026-05-05 19:15:11
+collusion_ring_candidates|dev_02107|116|151|116|0|4|14|40|2025-05-04 02:13:47|2026-05-06 20:12:12
+collusion_ring_candidates|dev_02375|115|115|115|0|4|15|0|2025-05-01 09:03:28|2026-05-06 09:56:25
+collusion_ring_candidates|dev_02154|114|181|114|0|7|17|72|2025-05-06 08:28:02|2026-05-03 15:15:11
+collusion_ring_candidates|dev_00907|113|114|113|0|6|13|0|2025-05-08 02:00:44|2026-05-06 08:36:30
+collusion_ring_candidates|dev_02737|113|143|113|0|3|17|32|2025-05-01 10:21:01|2026-05-07 01:55:27
+collusion_ring_candidates|dev_02380|112|138|112|0|6|21|30|2025-05-07 01:03:02|2026-04-26 06:39:17
+collusion_ring_candidates|dev_00972|109|139|109|0|12|15|32|2025-05-01 15:41:59|2026-05-05 15:10:55
+collusion_ring_candidates|dev_01517|109|145|109|0|9|17|40|2025-05-01 18:20:25|2026-05-03 20:29:24
+collusion_ring_candidates|dev_01975|108|145|108|0|9|15|40|2025-05-04 17:47:51|2026-05-04 16:01:16
+collusion_ring_candidates|dev_01006|107|171|107|0|5|10|72|2025-05-02 03:05:48|2026-05-06 02:20:11
+collusion_ring_candidates|dev_02972|106|107|106|0|11|24|0|2025-05-01 14:57:13|2026-05-06 11:51:04
+collusion_ring_candidates|dev_02439|106|134|106|0|10|13|32|2025-05-04 21:39:22|2026-05-03 16:44:30
+collusion_ring_candidates|dev_00374|106|157|106|0|8|17|56|2025-05-02 15:32:29|2026-05-07 10:09:36
+collusion_ring_candidates|dev_00709|105|107|105|0|11|17|0|2025-05-01 22:12:01|2026-05-04 17:06:34
+collusion_ring_candidates|dev_02228|105|164|105|0|3|13|64|2025-05-03 19:56:26|2026-05-07 13:18:54
+collusion_ring_candidates|dev_02515|104|104|104|0|5|18|0|2025-05-05 23:07:26|2026-05-03 10:18:29
+collusion_ring_candidates|dev_01952|102|144|102|0|4|13|48|2025-05-08 21:05:28|2026-05-06 14:02:24
+collusion_ring_candidates|dev_00508|98|142|98|0|5|20|48|2025-05-05 05:57:45|2026-05-04 05:41:57
+collusion_ring_candidates|dev_01609|98|99|98|0|5|18|0|2025-05-09 18:53:21|2026-05-01 15:52:40
+collusion_ring_candidates|dev_00078|98|99|98|0|3|19|0|2025-05-03 18:41:33|2026-05-02 06:19:13
+collusion_ring_candidates|dev_02150|95|145|95|0|9|12|56|2025-05-04 18:46:47|2026-04-27 21:11:49
+collusion_ring_candidates|dev_00200|92|95|92|0|8|13|0|2025-05-01 12:51:59|2026-04-23 16:24:00
+collusion_ring_candidates|dev_01215|28|28|28|0|3|7|0|2025-05-29 18:37:55|2026-04-26 23:49:40
+collusion_ring_candidates|dev_01138|28|28|28|0|2|5|0|2025-05-10 21:25:11|2026-04-14 03:42:46
+collusion_ring_candidates|dev_02023|28|28|28|0|0|3|0|2025-05-03 05:51:41|2026-05-01 04:13:19
+collusion_ring_candidates|dev_00794|26|26|26|0|3|7|0|2025-05-05 22:16:08|2026-04-20 22:26:59
+collusion_ring_candidates|dev_00911|26|26|26|0|3|4|0|2025-05-17 19:00:34|2026-04-30 03:13:33
+ranked_suspect_accounts|acc_02200|US|25|10606.22|0.68|18|2|8|25|8|109
+ranked_suspect_accounts|acc_01197|US|24|3323.01|0.791666666666667|17|4|8|24|8|109
+ranked_suspect_accounts|acc_00077|DE|24|2670.17|0.833333333333333|17|4|8|24|8|109
+ranked_suspect_accounts|acc_00778|US|25|3936.88|0.8|18|5|6|25|8|106
+ranked_suspect_accounts|acc_01470|US|23|2959.26|0.91304347826087|16|3|8|23|8|106
+ranked_suspect_accounts|acc_00645|DE|23|2807.96|0.782608695652174|16|3|8|23|8|106
+ranked_suspect_accounts|acc_01541|US|24|6177.0|0.625|17|3|7|24|8|105
+ranked_suspect_accounts|acc_04091|US|22|3130.99|0.863636363636364|15|3|8|22|8|104
+ranked_suspect_accounts|acc_04216|BR|22|2211.33|0.863636363636364|15|3|8|22|8|104
+ranked_suspect_accounts|acc_00925|US|22|10892.53|0.636363636363636|15|2|8|22|8|103
+ranked_suspect_accounts|acc_01280|FR|22|10488.75|0.681818181818182|15|2|8|22|8|103
+ranked_suspect_accounts|acc_03639|US|23|3716.16|0.652173913043478|16|3|7|23|8|103
+ranked_suspect_accounts|acc_00593|US|21|2254.61|0.714285714285714|14|4|8|21|8|103
+ranked_suspect_accounts|acc_01165|US|22|2214.25|0.636363636363636|15|2|8|22|8|103
+ranked_suspect_accounts|acc_02331|GB|22|5595.61|0.545454545454545|15|1|8|22|8|102
+ranked_suspect_accounts|acc_03564|BR|23|3423.4|0.608695652173913|16|2|7|23|8|102
+ranked_suspect_accounts|acc_01271|GB|21|3388.31|0.904761904761905|13|4|8|21|8|102
+ranked_suspect_accounts|acc_02053|US|21|2965.18|0.857142857142857|14|3|8|21|8|102
+ranked_suspect_accounts|acc_02056|GB|21|2722.28|0.904761904761905|14|3|8|21|8|102
+ranked_suspect_accounts|acc_02354|IN|21|2685.46|0.952380952380952|14|3|8|21|8|102
+ranked_suspect_accounts|acc_03697|US|21|2514.74|0.619047619047619|14|3|8|21|8|102
+ranked_suspect_accounts|acc_03781|US|21|2183.76|0.571428571428571|14|3|8|21|8|102
+ranked_suspect_accounts|acc_02422|BR|21|15558.62|0.666666666666667|14|2|8|21|8|101
+ranked_suspect_accounts|acc_03921|GB|22|11076.47|0.636363636363636|15|3|7|22|8|101
+ranked_suspect_accounts|acc_03951|US|24|9444.14|0.708333333333333|18|3|7|24|7|101
+ranked_suspect_accounts|acc_04338|BR|21|5868.15|0.666666666666667|14|2|8|21|8|101
+ranked_suspect_accounts|acc_03283|US|22|3351.16|0.954545454545455|15|5|6|22|8|100
+ranked_suspect_accounts|acc_00937|US|20|2735.87|0.95|13|3|8|20|8|100
+ranked_suspect_accounts|acc_03094|CA|23|5009.83|0.739130434782609|17|3|7|23|7|99
+ranked_suspect_accounts|acc_01772|BR|20|4257.8|0.85|13|2|8|20|8|99
+ranked_suspect_accounts|acc_03296|IN|22|2996.63|0.818181818181818|14|2|7|22|8|99
+ranked_suspect_accounts|acc_03976|US|19|2863.14|0.947368421052632|12|4|8|19|8|99
+ranked_suspect_accounts|acc_02997|GB|19|2464.19|0.894736842105263|12|4|8|19|8|99
+ranked_suspect_accounts|acc_04346|US|19|15918.63|0.631578947368421|12|3|8|19|8|98
+ranked_suspect_accounts|acc_03259|US|20|15814.85|0.6|13|1|8|20|8|98
+ranked_suspect_accounts|acc_04788|US|21|15379.26|0.666666666666667|14|2|7|21|8|98
+ranked_suspect_accounts|acc_02297|BR|20|15349.43|0.45|13|1|8|20|8|98
+ranked_suspect_accounts|acc_04194|US|20|13156.17|0.65|12|2|8|20|8|98
+ranked_suspect_accounts|acc_00698|CA|19|3456.98|0.578947368421053|12|3|8|19|8|98
+ranked_suspect_accounts|acc_02315|US|19|2773.72|0.894736842105263|12|3|8|19|8|98
+ranked_suspect_accounts|acc_01352|US|18|2594.71|0.888888888888889|11|5|8|18|8|98
+ranked_suspect_accounts|acc_04431|GB|19|2441.48|0.842105263157895|12|3|8|19|8|98
+ranked_suspect_accounts|acc_04978|IN|19|2431.4|0.894736842105263|11|4|8|19|8|98
+ranked_suspect_accounts|acc_01331|US|18|2339.47|0.777777777777778|11|5|8|18|8|98
+ranked_suspect_accounts|acc_00364|US|20|2075.67|0.65|13|1|8|20|8|98
+ranked_suspect_accounts|acc_01584|IN|19|5827.33|0.578947368421053|12|2|8|19|8|97
+ranked_suspect_accounts|acc_02304|GB|19|3371.08|0.894736842105263|12|2|8|19|8|97
+ranked_suspect_accounts|acc_02182|DE|19|2926.61|0.894736842105263|12|2|8|19|8|97
+ranked_suspect_accounts|acc_01540|DE|20|2882.39|0.85|13|3|7|20|8|97
+ranked_suspect_accounts|acc_03693|US|19|2601.51|0.789473684210526|11|3|8|19|8|97

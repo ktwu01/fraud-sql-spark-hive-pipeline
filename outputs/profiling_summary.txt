@@ -1,0 +1,13 @@
+Fraud Spark SQL profiling summary
+
+raw_accounts: 5075
+clean_accounts: 5000
+raw_transactions: 50000
+clean_transactions: 49988
+account_duplicate_rows_removed: 75
+transaction_far_future_rows_removed: 12
+transaction_rows_dropped: 12
+
+account_features_rows: 4999
+device_sharing_rows: 3000
+daily_txn_summary_rows: 372
