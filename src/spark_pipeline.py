@@ -115,7 +115,11 @@ def clean_tables(spark: SparkSession) -> tuple[int, int, int, int, int]:
             txn_ts,
             amount,
             CASE
-                WHEN amount IS NULL OR amount < 0 OR amount > 100000 THEN NULL
+                -- Null out negatives, nulls, and outliers above 50000, matching
+                -- the RDBMS cleansing in sql/03_clean.sql and the generator's
+                -- own outlier definition (amount > 50000) in src/generate_data.py
+                -- so the Spark and SQL cleaned_amount columns agree row for row.
+                WHEN amount IS NULL OR amount < 0 OR amount > 50000 THEN NULL
                 ELSE amount
             END AS cleaned_amount,
             currency,
