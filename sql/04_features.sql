@@ -4,6 +4,12 @@ Requires sql/03_clean.sql to have run first.
 
 Curated feature views for account, device, and daily transaction analysis.
 The daily summary includes rolling metrics built with SQL window functions.
+
+Velocity note: account_features exposes max_hourly_txns, the peak number of
+transactions an account made in any single hour. This is a different velocity
+metric from the Spark pipeline's txns_per_active_day (lifetime transactions per
+active day in src/spark_pipeline.py). The two are intentionally distinct
+signals and are named for what each computes.
 */
 
 DROP VIEW IF EXISTS daily_txn_summary;
@@ -52,7 +58,7 @@ SELECT
     COALESCE(r.approved_rate, 0) AS approved_rate,
     COALESCE(r.distinct_devices, 0) AS distinct_devices,
     COALESCE(r.distinct_ip_countries, 0) AS distinct_ip_countries,
-    COALESCE(v.max_hourly_txns, 0) AS velocity,
+    COALESCE(v.max_hourly_txns, 0) AS max_hourly_txns,
     COALESCE(r.known_fraud_txns, 0) AS known_fraud_txns
 FROM clean_accounts a
 LEFT JOIN account_rollup r
@@ -104,7 +110,7 @@ GROUP BY txn_day;
 
 SELECT 'account_features_preview' AS preview, *
 FROM account_features
-ORDER BY known_fraud_txns DESC, velocity DESC, total_amount DESC
+ORDER BY known_fraud_txns DESC, max_hourly_txns DESC, total_amount DESC
 LIMIT 50;
 
 SELECT 'device_sharing_preview' AS preview, *

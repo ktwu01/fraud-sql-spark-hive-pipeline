@@ -15,7 +15,7 @@ SELECT 'account_takeover_candidates' AS signal,
        af.account_id,
        af.country,
        af.total_txns,
-       af.velocity,
+       af.max_hourly_txns,
        af.distinct_devices,
        af.distinct_ip_countries,
        af.total_amount,
@@ -29,16 +29,16 @@ GROUP BY
     af.account_id,
     af.country,
     af.total_txns,
-    af.velocity,
+    af.max_hourly_txns,
     af.distinct_devices,
     af.distinct_ip_countries,
     af.total_amount,
     af.known_fraud_txns
-HAVING af.velocity >= 5
+HAVING af.max_hourly_txns >= 5
    AND (af.distinct_devices >= 2 OR af.distinct_ip_countries >= 2)
 ORDER BY
     foreign_ip_txns DESC,
-    af.velocity DESC,
+    af.max_hourly_txns DESC,
     af.distinct_ip_countries DESC,
     af.total_amount DESC
 LIMIT 50;
@@ -127,11 +127,11 @@ SELECT 'ranked_suspect_accounts' AS signal,
        af.approved_rate,
        af.distinct_devices,
        af.distinct_ip_countries,
-       af.velocity,
+       af.max_hourly_txns,
        COUNT(CASE WHEN ds.high_sharing = 1 THEN 1 END) AS txns_on_high_sharing_devices,
        SUM(ct.is_fraud) AS known_fraud_txns,
        (
-           af.velocity * 3
+           af.max_hourly_txns * 3
            + af.distinct_devices
            + af.distinct_ip_countries
            + COUNT(CASE WHEN ds.high_sharing = 1 THEN 1 END)
@@ -150,6 +150,6 @@ GROUP BY
     af.approved_rate,
     af.distinct_devices,
     af.distinct_ip_countries,
-    af.velocity
+    af.max_hourly_txns
 ORDER BY suspect_score DESC, af.total_amount DESC
 LIMIT 50;

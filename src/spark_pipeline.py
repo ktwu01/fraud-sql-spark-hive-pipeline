@@ -177,7 +177,7 @@ def build_curated_tables(spark: SparkSession) -> tuple[DataFrame, DataFrame, Dat
                 AVG(CASE WHEN UPPER(status) = 'APPROVED' THEN 1.0 ELSE 0.0 END) AS approved_rate,
                 COUNT(DISTINCT device_id) AS distinct_devices,
                 COUNT(DISTINCT ip_country) AS distinct_ip_countries,
-                COUNT(*) / (DATEDIFF(MAX(txn_ts), MIN(txn_ts)) + 1) AS velocity,
+                COUNT(*) / (DATEDIFF(MAX(txn_ts), MIN(txn_ts)) + 1) AS txns_per_active_day,
                 MIN(txn_ts) AS first_txn_ts,
                 MAX(txn_ts) AS last_txn_ts,
                 MAX(is_fraud) AS label_is_fraud
@@ -192,7 +192,7 @@ def build_curated_tables(spark: SparkSession) -> tuple[DataFrame, DataFrame, Dat
             r.approved_rate,
             r.distinct_devices,
             r.distinct_ip_countries,
-            r.velocity,
+            r.txns_per_active_day,
             r.first_txn_ts,
             r.last_txn_ts,
             r.label_is_fraud
