@@ -54,7 +54,7 @@ cat sql/03_clean.sql sql/04_features.sql sql/05_fraud_signals.sql | sqlite3 data
 
 The clean and feature SQL files create views. For SQLite CLI use, concatenate dependent files in one invocation because those views do not persist across separate CLI connections.
 
-PySpark needs Java. The verified run used Java 11, Amazon Corretto, Spark master `local[2]`, `pyspark` 4.1.2, `pyarrow` for Parquet IO, and the `sqlite3` CLI.
+PySpark needs Java. pyspark 4.1.2 requires Java 17 or newer; the verified run used Java 17 (Homebrew openjdk@17), Spark master `local[2]`, `pyspark` 4.1.2, `pyarrow` for Parquet IO, and the `sqlite3` CLI.
 
 ## Repo layout
 
@@ -87,9 +87,9 @@ fraud-sql-spark-hive-pipeline/
     device_sharing_top.csv       Top 50 devices by distinct_accounts.
     daily_txn_summary.csv        All 372 daily summary rows.
     profiling_summary.txt        Spark profiling summary.
-    sql_02_profile.txt           21-line SQL profiling output.
-    sql_04_features.txt          153-line SQL feature output.
-    sql_05_fraud_signals.txt     79-line SQL fraud signal output.
+    sql_02_profile.txt           SQL profiling output.
+    sql_04_features.txt          SQL feature output.
+    sql_05_fraud_signals.txt     SQL fraud signal output.
 ```
 
 ## Sample output
