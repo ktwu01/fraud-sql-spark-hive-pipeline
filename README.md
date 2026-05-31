@@ -8,37 +8,106 @@ PORTFOLIO / EDUCATIONAL project on SYNTHETIC data only, NOT production, NOT real
 
 > "Mining, preparing, cleansing, and analyzing structured data using SQL/Python"
 
+## Overview
+
+This demo is a deterministic synthetic fraud analytics pipeline. The generator creates raw account, device, and transaction tables with planted account_takeover, payment_fraud, and collusion_ring labels. The clean-room run used seed=42 and produced 5075 raw account rows, 3000 raw device rows, and 50000 raw transaction rows.
+
+Raw Parquet under `data/parquet/` acts as the Apache Hive warehouse. PySpark reads those warehouse tables, runs Spark SQL for joins, aggregates, cleaning, window-function dedupe, and velocity features, then writes curated Parquet feature tables under `data/parquet/curated/`.
+
+SQLite acts as the local RDBMS and PostgreSQL stand-in. It intentionally loads the raw messy data, 5075 account rows, 3000 device rows, and 50000 transaction rows, so the ANSI SQL views perform the same mining and cleansing work locally.
+
 ## Architecture
 
-This section is scaffolded in step 1 and will be filled in with implementation details in later steps.
-
-The synthetic generator will produce ~50k transactions, ~5k accounts, and ~3k devices with planted fraud patterns: account takeover, payment fraud, and collusion rings.
-
-Raw data will be written to Parquet, acting as the Apache Hive warehouse. A cleaned copy will be loaded into a local SQLite database, acting as the RDBMS / PostgreSQL stand-in. The same ANSI SQL runs on PostgreSQL or MySQL with minor connection and type adjustments.
-
-A PySpark job will read the Parquet Hive tables and run Spark SQL to join, aggregate, clean, and write curated feature tables. Plain `.sql` files will demonstrate the same mining and cleansing workflow on the RDBMS.
+1. `src/generate_data.py` creates deterministic synthetic data with planted fraud patterns.
+2. Raw account, device, and transaction data is written as Parquet, representing the Apache Hive warehouse layer.
+3. `src/spark_pipeline.py` uses PySpark Spark SQL on `local[2]` to clean and curate features.
+4. Spark cleaning keeps 5000 account rows after removing 75 duplicate rows with `ROW_NUMBER`, coalesces null or empty country values to `UNKNOWN`, and normalizes country and currency with `TRIM` and `UPPER`.
+5. Spark cleaning keeps 49930 transaction rows after removing 70 far-future-timestamp rows. Amount cleansing writes `cleaned_amount`, nulling out negatives, nulls, and outliers above 100000.
+6. `src/load_sqlite.py` loads the raw messy data into `data/sqlite/fraud.db`.
+7. `sql/*.sql` demonstrates ANSI SQL profiling, cleaning, feature building, and fraud signal queries against the RDBMS layer.
 
 ## How to run
 
-Filled in later steps. The final workflow will use `run.sh`.
+Primary end-to-end run:
+
+```bash
+export PYTHON=../.venv-shared/bin/python
+export JAVA_HOME=$(/usr/libexec/java_home)
+./run.sh
+```
+
+Run each step individually:
+
+```bash
+export PYTHON=../.venv-shared/bin/python
+export JAVA_HOME=$(/usr/libexec/java_home)
+
+$PYTHON src/generate_data.py
+$PYTHON src/spark_pipeline.py
+$PYTHON src/load_sqlite.py
+
+sqlite3 data/sqlite/fraud.db < sql/01_schema.sql
+sqlite3 data/sqlite/fraud.db < sql/02_profile.sql > outputs/sql_02_profile.txt
+cat sql/03_clean.sql sql/04_features.sql | sqlite3 data/sqlite/fraud.db > outputs/sql_04_features.txt
+cat sql/03_clean.sql sql/04_features.sql sql/05_fraud_signals.sql | sqlite3 data/sqlite/fraud.db > outputs/sql_05_fraud_signals.txt
+```
+
+The clean and feature SQL files create views. For SQLite CLI use, concatenate dependent files in one invocation because those views do not persist across separate CLI connections.
+
+PySpark needs Java. The verified run used Java 11, Amazon Corretto, Spark master `local[2]`, `pyspark` 4.1.2, `pyarrow` for Parquet IO, and the `sqlite3` CLI.
 
 ## Repo layout
-
-Filled in later steps.
 
 ```text
 fraud-sql-spark-hive-pipeline/
   README.md
+  RESULTS.md
   LICENSE
   requirements.txt
-  run.sh
+  run.sh                         End-to-end local pipeline runner.
   src/
+    generate_data.py             Creates deterministic synthetic raw data and samples.
+    spark_pipeline.py            Runs Spark SQL cleaning and curated feature writes.
+    load_sqlite.py               Loads raw messy data into SQLite.
   sql/
+    01_schema.sql                RDBMS table schema and type notes.
+    02_profile.sql               Raw data profiling queries.
+    03_clean.sql                 Clean account and transaction views.
+    04_features.sql              Account, device, and daily feature views.
+    05_fraud_signals.sql         Fraud signal queries for planted patterns.
   data/
     sample/
+      accounts_sample.csv        Committed synthetic account sample.
+      devices_sample.csv         Committed synthetic device sample.
+      transactions_sample.csv    Committed synthetic transaction sample.
+    parquet/                     Gitignored runtime Parquet warehouse.
+    sqlite/                      Gitignored runtime SQLite database.
   outputs/
+    account_features_preview.csv Top 50 accounts by total_amount.
+    device_sharing_top.csv       Top 50 devices by distinct_accounts.
+    daily_txn_summary.csv        All 398 daily summary rows.
+    profiling_summary.txt        Spark profiling summary.
+    sql_02_profile.txt           21-line SQL profiling output.
+    sql_04_features.txt          153-line SQL feature output.
+    sql_05_fraud_signals.txt     79-line SQL fraud signal output.
 ```
 
 ## Sample output
 
-Filled in later steps.
+The verified clean-room run produced these headline results:
+
+| Area | Result |
+| --- | --- |
+| Raw Parquet warehouse | accounts 5075 rows, devices 3000 rows, transactions 50000 rows |
+| Spark clean accounts | 5000 rows, with 75 duplicate rows removed by `ROW_NUMBER` dedupe |
+| Spark clean transactions | 49930 rows, with 70 far-future-timestamp rows removed |
+| Fraud labels | 2955 fraud rows, 5.91 percent prevalence |
+| Fraud type counts | account_takeover 960, collusion_ring 800, payment_fraud 1195, none 47045 |
+| Curated feature tables | account_features 5000 rows, device_sharing 3000 rows, daily_txn_summary 398 rows |
+| SQLite raw load | accounts 5075 rows, devices 3000 rows, transactions 50000 rows |
+
+Committed sample outputs are under `outputs/`. Committed synthetic CSV samples are under `data/sample/`.
+
+## Portability
+
+The ANSI SQL runs locally with `sqlite3`. The same SQL is structured to run on PostgreSQL, MySQL, and Microsoft SQL Server with the dialect notes embedded as comments in the SQL files for date buckets, timestamps, booleans, numeric types, and interval syntax.
