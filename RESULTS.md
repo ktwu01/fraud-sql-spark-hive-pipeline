@@ -10,7 +10,7 @@ These results come from a deterministic clean-room end-to-end run with seed=42.
 | --- | ---: | ---: | ---: | --- |
 | accounts | 5075 | 5000 | 75 duplicate rows | `ROW_NUMBER` dedupe, null or empty country coalesced to `UNKNOWN`, country normalized with `TRIM` and `UPPER` |
 | devices | 3000 | 3000 | 0 | Used as generated for device sharing features |
-| transactions | 50000 | 49930 | 70 far-future-timestamp rows | `cleaned_amount` nulls out negatives, nulls, and outliers above 100000 |
+| transactions | 50000 | 49988 | 12 far-future-timestamp rows | `cleaned_amount` nulls out negatives, nulls, and outliers above 100000 |
 
 ## Fraud labels
 
@@ -27,9 +27,9 @@ These results come from a deterministic clean-room end-to-end run with seed=42.
 
 | Feature table | Rows |
 | --- | ---: |
-| account_features | 5000 |
+| account_features | 4999 |
 | device_sharing | 3000 |
-| daily_txn_summary | 398 |
+| daily_txn_summary | 372 |
 
 ## What the pipeline demonstrates
 
@@ -40,4 +40,4 @@ These results come from a deterministic clean-room end-to-end run with seed=42.
 
 ## How these numbers were produced
 
-The numbers were produced by running `./run.sh` with the shared venv Python at `../.venv-shared/bin/python`, `pyspark` 4.1.2, `pyarrow`, Java 11, Spark master `local[2]`, and the `sqlite3` CLI. The run used seed=42 and is deterministic.
+The numbers were produced by running `./run.sh` with the shared venv Python at `../.venv-shared/bin/python`, `pyspark` 4.1.2, `pyarrow`, a Java 17 runtime (required by pyspark 4.1.2), Spark master `local[2]`, and the `sqlite3` CLI. The run used seed=42 and is deterministic.

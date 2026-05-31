@@ -22,7 +22,7 @@ SQLite acts as the local RDBMS and PostgreSQL stand-in. It intentionally loads t
 2. Raw account, device, and transaction data is written as Parquet, representing the Apache Hive warehouse layer.
 3. `src/spark_pipeline.py` uses PySpark Spark SQL on `local[2]` to clean and curate features.
 4. Spark cleaning keeps 5000 account rows after removing 75 duplicate rows with `ROW_NUMBER`, coalesces null or empty country values to `UNKNOWN`, and normalizes country and currency with `TRIM` and `UPPER`.
-5. Spark cleaning keeps 49930 transaction rows after removing 70 far-future-timestamp rows. Amount cleansing writes `cleaned_amount`, nulling out negatives, nulls, and outliers above 100000.
+5. Spark cleaning keeps 49988 transaction rows after removing 12 far-future-timestamp rows. Amount cleansing writes `cleaned_amount`, nulling out negatives, nulls, and outliers above 100000.
 6. `src/load_sqlite.py` loads the raw messy data into `data/sqlite/fraud.db`.
 7. `sql/*.sql` demonstrates ANSI SQL profiling, cleaning, feature building, and fraud signal queries against the RDBMS layer.
 
@@ -32,7 +32,7 @@ Primary end-to-end run:
 
 ```bash
 export PYTHON=../.venv-shared/bin/python
-export JAVA_HOME=$(/usr/libexec/java_home)
+export JAVA_HOME=$(/usr/libexec/java_home -v 17)  # pyspark 4.1.2 needs Java 17+
 ./run.sh
 ```
 
@@ -40,7 +40,7 @@ Run each step individually:
 
 ```bash
 export PYTHON=../.venv-shared/bin/python
-export JAVA_HOME=$(/usr/libexec/java_home)
+export JAVA_HOME=$(/usr/libexec/java_home -v 17)  # pyspark 4.1.2 needs Java 17+
 
 $PYTHON src/generate_data.py
 $PYTHON src/spark_pipeline.py
@@ -85,7 +85,7 @@ fraud-sql-spark-hive-pipeline/
   outputs/
     account_features_preview.csv Top 50 accounts by total_amount.
     device_sharing_top.csv       Top 50 devices by distinct_accounts.
-    daily_txn_summary.csv        All 398 daily summary rows.
+    daily_txn_summary.csv        All 372 daily summary rows.
     profiling_summary.txt        Spark profiling summary.
     sql_02_profile.txt           21-line SQL profiling output.
     sql_04_features.txt          153-line SQL feature output.
@@ -100,10 +100,10 @@ The verified clean-room run produced these headline results:
 | --- | --- |
 | Raw Parquet warehouse | accounts 5075 rows, devices 3000 rows, transactions 50000 rows |
 | Spark clean accounts | 5000 rows, with 75 duplicate rows removed by `ROW_NUMBER` dedupe |
-| Spark clean transactions | 49930 rows, with 70 far-future-timestamp rows removed |
+| Spark clean transactions | 49988 rows, with 12 far-future-timestamp rows removed |
 | Fraud labels | 2955 fraud rows, 5.91 percent prevalence |
 | Fraud type counts | account_takeover 960, collusion_ring 800, payment_fraud 1195, none 47045 |
-| Curated feature tables | account_features 5000 rows, device_sharing 3000 rows, daily_txn_summary 398 rows |
+| Curated feature tables | account_features 4999 rows, device_sharing 3000 rows, daily_txn_summary 372 rows |
 | SQLite raw load | accounts 5075 rows, devices 3000 rows, transactions 50000 rows |
 
 Committed sample outputs are under `outputs/`. Committed synthetic CSV samples are under `data/sample/`.
