@@ -12,9 +12,18 @@ PORTFOLIO / EDUCATIONAL project on SYNTHETIC data only, NOT production, NOT real
 
 This demo is a deterministic synthetic fraud analytics pipeline. The generator creates raw account, device, and transaction tables with planted account_takeover, payment_fraud, and collusion_ring labels. The clean-room run used seed=42 and produced 5075 raw account rows, 3000 raw device rows, and 50000 raw transaction rows.
 
-Raw Parquet under `data/parquet/` acts as the Apache Hive warehouse. PySpark reads those warehouse tables, runs Spark SQL for joins, aggregates, cleaning, window-function dedupe, and velocity features, then writes curated Parquet feature tables under `data/parquet/curated/`.
+Raw Parquet under `data/parquet/` stands in for the Apache Hive warehouse layer. PySpark reads those Parquet directories as Spark temp views, runs Spark SQL for joins, aggregates, cleaning, window-function dedupe, and velocity features, then writes curated Parquet feature tables under `data/parquet/curated/`.
 
-SQLite acts as the local RDBMS and PostgreSQL stand-in. It intentionally loads the raw messy data, 5075 account rows, 3000 device rows, and 50000 transaction rows, so the ANSI SQL views perform the same mining and cleansing work locally.
+SQLite stands in for the local RDBMS. It intentionally loads the raw messy data, 5075 account rows, 3000 device rows, and 50000 transaction rows, so the ANSI-style SQL views perform the same mining and cleansing work locally.
+
+### Scope and honest limitations
+
+This is a local, single-machine demo, not a production deployment:
+
+- There is no real Hive metastore. The Parquet directories are read directly into Spark temp views, which exercises the Spark SQL query and feature-engineering work without a metastore or external table DDL.
+- The RDBMS layer is SQLite only. There is no live MySQL, PostgreSQL, or SQL Server, and no JDBC connection. The SQL is written in an ANSI-leaning style with per-dialect notes in the SQL file comments, but the executable path uses SQLite functions (`strftime`, `datetime`), so the SQL is not drop-in portable without the documented dialect edits.
+- Spark reads Parquet, not the RDBMS. Spark and the SQLite SQL run as two parallel implementations of the same cleansing and feature logic over the same synthetic data; the pipeline does not have Spark query SQLite over JDBC.
+- The fraud-signal queries are illustrative. The `ranked_suspect_accounts` score in `sql/05_fraud_signals.sql` intentionally includes the synthetic `is_fraud` ground-truth label to show how a labeled signal would rank accounts; a deployable detector would not have access to that label at scoring time.
 
 ## Architecture
 

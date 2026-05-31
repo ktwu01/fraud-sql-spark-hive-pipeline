@@ -130,6 +130,12 @@ SELECT 'ranked_suspect_accounts' AS signal,
        af.max_hourly_txns,
        COUNT(CASE WHEN ds.high_sharing = 1 THEN 1 END) AS txns_on_high_sharing_devices,
        SUM(ct.is_fraud) AS known_fraud_txns,
+       -- NOTE: this score intentionally includes the synthetic is_fraud
+       -- ground-truth label (the SUM(ct.is_fraud) * 5 term) to demonstrate how
+       -- a labeled signal would rank accounts. This is a teaching artifact, not
+       -- a deployable detector: a production scorer would not have the label at
+       -- scoring time. The behavioral terms above (velocity, device and IP
+       -- spread, shared-device exposure) are the label-free signals.
        (
            af.max_hourly_txns * 3
            + af.distinct_devices
