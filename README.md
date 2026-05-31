@@ -22,7 +22,7 @@ SQLite acts as the local RDBMS and PostgreSQL stand-in. It intentionally loads t
 2. Raw account, device, and transaction data is written as Parquet, representing the Apache Hive warehouse layer.
 3. `src/spark_pipeline.py` uses PySpark Spark SQL on `local[2]` to clean and curate features.
 4. Spark cleaning keeps 5000 account rows after removing 75 duplicate rows with `ROW_NUMBER`, coalesces null or empty country values to `UNKNOWN`, and normalizes country and currency with `TRIM` and `UPPER`.
-5. Spark cleaning keeps 49988 transaction rows after removing 12 far-future-timestamp rows. Amount cleansing writes `cleaned_amount`, nulling out negatives, nulls, and outliers above 100000.
+5. Spark cleaning keeps 49988 transaction rows after removing 12 far-future-timestamp rows. Amount cleansing writes `cleaned_amount`, nulling out negatives, nulls, and outliers above 50000. The same 50000 outlier threshold is used by the RDBMS cleansing in `sql/03_clean.sql`, so the Spark and SQL `cleaned_amount` columns agree row for row.
 6. `src/load_sqlite.py` loads the raw messy data into `data/sqlite/fraud.db`.
 7. `sql/*.sql` demonstrates ANSI SQL profiling, cleaning, feature building, and fraud signal queries against the RDBMS layer.
 
@@ -52,7 +52,7 @@ cat sql/03_clean.sql sql/04_features.sql | sqlite3 data/sqlite/fraud.db > output
 cat sql/03_clean.sql sql/04_features.sql sql/05_fraud_signals.sql | sqlite3 data/sqlite/fraud.db > outputs/sql_05_fraud_signals.txt
 ```
 
-The clean and feature SQL files create views. For SQLite CLI use, concatenate dependent files in one invocation because those views do not persist across separate CLI connections.
+The clean and feature SQL files create regular views, which do persist in the database file across connections. The individual run snippets above concatenate the dependent files into one invocation only so a fresh checkout produces every output in a single pass; if you have already run files 03 and 04 once against the database, files 04 and 05 can also be run on their own in a later connection.
 
 PySpark needs Java. pyspark 4.1.2 requires Java 17 or newer; the verified run used Java 17 (Homebrew openjdk@17), Spark master `local[2]`, `pyspark` 4.1.2, `pyarrow` for Parquet IO, and the `sqlite3` CLI.
 
